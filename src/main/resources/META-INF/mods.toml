@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="sahur"
+version="1.0.0"
+displayName="Night Drummer Horror"
+description="Horror: you stole his fridge."
